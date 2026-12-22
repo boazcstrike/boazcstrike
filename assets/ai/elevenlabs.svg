@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="56" viewBox="0 0 160 56" role="img" aria-label="ElevenLabs, voice AI">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8b949e" stop-opacity=".28"/><stop offset=".75" stop-color="#8b949e" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="159" height="55" rx="10" fill="#0d1117"/>
+<rect x=".5" y=".5" width="159" height="55" rx="10" fill="url(#g)" stroke="#30363d"/>
+<rect x="10" y="10" width="36" height="36" rx="9" fill="#000000" stroke="#fff" stroke-opacity=".16"/>
+<svg x="17" y="17" width="22" height="22" viewBox="0 0 24 24" fill="#fff" color="#fff" fill-rule="evenodd"><path d="M5 0h5v24H5V0zM14 0h5v24h-5V0z"></path></svg>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><text x="55" y="26" fill="#f0f6fc" font-size="14" font-weight="600">ElevenLabs</text><text x="55" y="41" fill="#9da7b3" font-size="11">voice AI</text></g>
+</svg>
