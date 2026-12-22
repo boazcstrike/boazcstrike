@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="56" viewBox="0 0 160 56" role="img" aria-label="Claude Code, coding agent">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#D97757" stop-opacity=".28"/><stop offset=".75" stop-color="#D97757" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="159" height="55" rx="10" fill="#0d1117"/>
+<rect x=".5" y=".5" width="159" height="55" rx="10" fill="url(#g)" stroke="#30363d"/>
+<rect x="10" y="10" width="36" height="36" rx="9" fill="#D97757" stroke="#fff" stroke-opacity=".16"/>
+<svg x="17" y="17" width="22" height="22" viewBox="0 0 24 24" fill="#fff" color="#fff" fill-rule="evenodd"><path clip-rule="evenodd" d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z"></path></svg>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><text x="55" y="26" fill="#f0f6fc" font-size="14" font-weight="600">Claude Code</text><text x="55" y="41" fill="#9da7b3" font-size="11">coding agent</text></g>
+</svg>
