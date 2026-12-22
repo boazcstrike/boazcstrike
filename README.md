@@ -118,7 +118,7 @@ Leaderboards: [ai benches](https://github.com/panilya/awesome-ai-benchmarks)
 
 ## 🤖 AI Arsenal
 
-<sub>My herd of AI agents, wrangled across <b>8 providers</b> and <b>6 harnesses</b>. Some I pay for, most are kindly sponsored. 🐏</sub>
+<sub>My herd of AI agents, wrangled across <b>10 providers</b> and <b>7 harnesses</b>. Some I pay for, most are kindly sponsored. 🐏</sub>
 
 #### Models & subscriptions
 
@@ -132,7 +132,7 @@ Leaderboards: [ai benches](https://github.com/panilya/awesome-ai-benchmarks)
 <a href="https://platform.deepseek.com"><img alt="DeepSeek, API credits" src="./assets/ai/deepseek.svg" width="158" /></a>
 <a href="https://typesafe.ai"><img alt="Jev, API credits" src="./assets/ai/jev.svg" width="158" /></a>
 
-#### Agents & harnesses
+#### Agents, harnesses & runtimes
 
 <a href="https://github.com/anthropics/claude-code"><img alt="Claude Code, coding agent" src="./assets/ai/claude-code.svg" width="158" /></a>
 <a href="https://x.ai/cli"><img alt="Grok Build, coding agent" src="./assets/ai/grok-build.svg" width="158" /></a>
@@ -141,6 +141,15 @@ Leaderboards: [ai benches](https://github.com/panilya/awesome-ai-benchmarks)
 <br/>
 <a href="https://herdr.dev"><img alt="Herdr, agent runtime" src="./assets/ai/herdr.svg" width="158" /></a>
 <a href="https://github.com/uwuclxdy/clauth"><img alt="clauth, quick switcheroos" src="./assets/ai/clauth.svg" width="158" /></a>
+<a href="https://opencode.ai"><img alt="OpenCode, rarely used" src="./assets/ai/opencode.svg" width="158" /></a>
+<a href="https://ollama.com"><img alt="Ollama, now and then" src="./assets/ai/ollama.svg" width="158" /></a>
+
+#### Voice, image & video
+
+<a href="https://elevenlabs.io"><img alt="ElevenLabs, voice AI" src="./assets/ai/elevenlabs.svg" width="158" /></a>
+<a href="https://higgsfield.ai"><img alt="Higgsfield, image &amp; video AI" src="./assets/ai/higgsfield.svg" width="158" /></a>
+<a href="https://github.com/RVC-Boss/GPT-SoVITS"><img alt="GPT-SoVITS, local voice AI" src="./assets/ai/gpt-sovits.svg" width="158" /></a>
+<a href="https://github.com/lllyasviel/stable-diffusion-webui-forge"><img alt="Stable Diffusion Forge, local image AI" src="./assets/ai/sd-forge.svg" width="158" /></a>
 
 <details>
 <summary><b>🧭 How I route the work</b></summary>
